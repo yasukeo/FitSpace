@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="14" fill="#080E1A"/>
+  <g fill="none" stroke="#FF9000" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- plaques gauche de l'haltère -->
+    <path d="M12 24v16"/>
+    <path d="M19 19v26"/>
+    <!-- plaques droite de l'haltère -->
+    <path d="M52 24v16"/>
+    <path d="M45 19v26"/>
+    <!-- barre = ligne cardio (signature de marque) -->
+    <path d="M19 32h6l3.5-10 4 20 3.5-10h6"/>
+  </g>
+</svg>
